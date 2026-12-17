@@ -2,7 +2,7 @@ import os
 
 TEXT = (
     "My thumb snoozed the alarm nine times in my sleep like it had "
-    "its own job. The nine snooze notifications just told me. "
+    "its own job. The nine snooze notifications told me. "
     "Sorry, leaving now."
 )
 
